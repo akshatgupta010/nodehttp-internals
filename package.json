@@ -19,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/akshatgupta010/nodehttp-internals/issues"
   },
-  "homepage": "https://github.com/akshatgupta010/nodehttp-internals#readme"
+  "homepage": "https://github.com/akshatgupta010/nodehttp-internals#readme",
+  "dependencies": {
+    "url": "^0.11.4"
+  }
 }
